@@ -2,6 +2,8 @@
 
 **Clause-Aware Intelligent Retrieval Engine.** Ask plain-language questions about insurance policies and other long documents, and get answers based on the document's own text.
 
+**[Try the live demo](https://devparth27.github.io/claire-ai-demo/)**: pick a question and see the clause that answers it. It uses saved answers from the full version.
+
 > **This is a public showcase.** It has the architecture, the API and a runnable skeleton with placeholder logic. The full engine (document processing, search and prompting) is in a private repository.
 
 ## The problem
